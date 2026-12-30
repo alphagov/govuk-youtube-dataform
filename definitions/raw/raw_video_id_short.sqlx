@@ -1,7 +1,7 @@
 -- Table containing video_id and it's classification i.e. short or long
 config {
     type: "view",
-    tags: ["raw"]
+    tags: ["raw"],
     assertions: {
         uniqueKey: ["video_id", "long_short_format"],
         nonNull: ["video_id", "long_short_format"]
